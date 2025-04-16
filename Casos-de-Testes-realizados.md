@@ -1,3 +1,5 @@
+_CT realizado em 16/04/2025 às 17h30_
+
 ## **1. Cenário geral da aplicação “Fala Cidadão**
 A aplicação “Fala Cidadão” é um site onde os cidadãos podem denunciar problemas urbanos. Para realizar uma denúncia, é necessário que o usuário esteja logado na plataforma, o que implica que ele já tenha se cadastrado previamente.
 Se o usuário tentar acessar a página de inserção de denúncia sem estar logado, o sistema deverá exibir uma mensagem informando que o login é necessário e, automaticamente, redirecionar o usuário para a página de login.
