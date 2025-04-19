@@ -37,12 +37,12 @@ Será considerada pronta as funcionalidades que passarem pelas verificações e 
 
 Foi encontrado um bug pequeno no CT05. Após o usuário realizar o Login, o sistema deveria redirecionar para a página inicial, contudo, esta redirecionando para a página de Lista de Denúncias. O Bug causa quase nenhum impacto na funcionalidade porém atrapalha a experiência. Considerando que este bug ainda não foi para o ambiente de produção, deve se dar atenção a ele antes da nova release, tendo esse bug uma baixa prioridade na sprint.
 
-Edit: Em 19/04/2025 foi corrigido o bug do CT05:
+_Edit: Em 19/04/2025 foi corrigido o bug do CT05:_
 ![image](https://github.com/user-attachments/assets/0137e0fc-8f6c-4a05-964c-7bd2da0f32b4)
 
 <p align="left">
-  <img src="https://github.com/user-attachments/assets/d208925e-3ad0-49f5-b49e-4711f5295fc4" width="600"/>
-  <img src="https://github.com/user-attachments/assets/586a964d-f2ba-4fa5-9b13-2976ba8731a8" width="600"/>
+  <img src="https://github.com/user-attachments/assets/d208925e-3ad0-49f5-b49e-4711f5295fc4" width="400"/>
+  <img src="https://github.com/user-attachments/assets/586a964d-f2ba-4fa5-9b13-2976ba8731a8" width="400"/>
 </p>
 
 ## **7. Análise dos Resultados e próximos passos**
