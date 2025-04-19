@@ -1,17 +1,12 @@
-# 📌 Documentação dos Testes Automatizados (Front-end)
+# 📌 Documentação dos Testes Automatizados
 
 ### 📂 Localização dos Testes
-
-Os testes unitários e de integração estão localizados em:
-
 - **Diretório** `test` **dentro do código:** `src/test/`
 - **Arquivos que terminam com:** `.test.tsx`
 
-### 🛠 Bibliotecas Utilizadas
+### 🛠 Biblioteca Utilizada: **Jest**.
 
-- **Jest**: Para testes unitários e de integração.
-
-### ▶️ Como Rodar os Testes Jest
+### ▶️ Como Rodar os Testes
 
 Se estiver usando **npm**, execute o comando: `npm run test`
 
@@ -29,10 +24,3 @@ Se estiver usando **npm**, execute o comando: `npm run test`
 É gerado um relatório detalhando da cobertura de testes com o comando `npm run test`.
 
 Esse comando exibirá um resumo da cobertura diretamente no terminal e criará um relatório em HTML dentro da pasta `coverage/`, que pode ser aberto no navegador para uma análise mais detalhada.
-
----
-
-## Referências
-
--[Documentação do Jest](https://jestjs.io/pt-BR/)
-
