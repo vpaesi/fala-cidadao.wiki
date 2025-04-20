@@ -10,4 +10,4 @@ O desenvolvimento do projeto foi focado nos objetivos de Desenvolvimento Sustent
 
 E visando o impacto da melhorar a infraestrutura e qualidade de vida na cidade.
 
-O projeto começou a ser desenvolvido em 19/02/2025 e foi finalizado em abril de 2025.
+O projeto começou a ser desenvolvido em 19/02/2025 e foi finalizado em 19/04/2025.
